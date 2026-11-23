@@ -155,7 +155,7 @@ toc_title: Contents
     <div class="pos-meta">
       Hardware-Aware AI for Analog and RF Circuits &middot; 9 October 2026
     </div>
-    <div class="pos-stats"><b>131</b> applications</div>
+    <div class="pos-stats"><b>131</b> applications &middot; <b>7</b> invited to interview</div>
   </li>
   <li class="pos-item">
     <div class="pos-title">PhD Student<span class="pos-closed">closed</span></div>
