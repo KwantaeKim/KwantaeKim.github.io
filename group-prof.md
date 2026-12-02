@@ -488,6 +488,13 @@ toc_title: TSirc Group
 <div class="tab-row" style="display: flex; align-items: center;">
   <div class="tab-cell" style="flex: 5;">
     <span style="margin-right: 2em;"></span>
+    • IEEE ESSERC Architectures and Circuits for AI and ML <br>
+  </div>
+  <div class="tab-cell" style="flex: 1; text-align: right; white-space: nowrap;">2026 ~</div>  
+</div>
+<div class="tab-row" style="display: flex; align-items: center;">
+  <div class="tab-cell" style="flex: 5;">
+    <span style="margin-right: 2em;"></span>
     • IEEE CICC Biomedical Technologies and Applications <br>
   </div>
   <div class="tab-cell" style="flex: 1; text-align: right; white-space: nowrap;">2026 ~</div>  
