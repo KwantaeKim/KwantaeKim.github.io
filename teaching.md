@@ -61,7 +61,7 @@ tr:hover .hover-iitguwahati {left: -110px; top:calc(50% - 45px); visibility: vis
 <thead class="skip"><tr><th>.</th></tr></thead><tbody class='talk'>
   <tr><td class="tg-desc">
     <span style='color: #4A61C8;'>
-    ELEC-E9520 Analog Integrated Circuits II
+    ELEC-E9520 Analog Integrated Circuits II (5 ECTS)
     <div class="img-container"><img src="./../img/icons/logo--aalto.png" class="hover-aalto"></div>
     </span>
     <div class="tab-row">
@@ -72,7 +72,7 @@ tr:hover .hover-iitguwahati {left: -110px; top:calc(50% - 45px); visibility: vis
   <tr><td class="tg-desc">
     <span style='color: #4A61C8;'>
     <a href="https://mycourses.aalto.fi/course/view.php?id=51743" target="_blank">
-    ELEC-E9510 Analog Integrated Circuits I
+    ELEC-E9510 Analog Integrated Circuits I (5 ECTS)
     </a>
     <div class="img-container"><img src="./../img/icons/logo--aalto.png" class="hover-aalto"></div>
     </span>
@@ -103,7 +103,7 @@ tr:hover .hover-iitguwahati {left: -110px; top:calc(50% - 45px); visibility: vis
   <tr><td class="tg-desc">
     <span style='color: #4A61C8;'>
     <a href="https://mycourses.aalto.fi/enrol/index.php?id=48372" target="_blank">
-    ELEC-E3530 Integrated Analog Systems D (5 ECTS)
+    ELEC-E3530 Integrated Analog Systems (5 ECTS)
     </a>
     <div class="img-container"><img src="./../img/icons/logo--aalto.png" class="hover-aalto"></div>
     </span>
