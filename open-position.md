@@ -109,6 +109,15 @@ toc_title: Contents
   </div>
 </div>
 
+<ul class="pos-list" style="margin-top: 0.8em;">
+  <li class="pos-item">
+    <div class="pos-title">Research Assistant<span class="pos-closed pos-progress">coming soon</span></div>
+    <div class="pos-meta">
+      Semi-Summer program
+    </div>
+  </li>
+</ul>
+
 <br>
 <br>
 
@@ -151,11 +160,11 @@ toc_title: Contents
 
 <ul class="pos-list">
   <li class="pos-item">
-    <div class="pos-title">PhD Student<span class="pos-closed">closed</span><span class="pos-closed pos-progress">review in progress</span></div>
+    <div class="pos-title">PhD Student<span class="pos-closed">closed</span></div>
     <div class="pos-meta">
-      Hardware-Aware AI for Analog and RF Circuits &middot; 9 October 2026
+      <a href="https://research.fi/en/results/funding/89461" target="_blank">OSCAR project</a> &middot; 9 October 2026
     </div>
-    <div class="pos-stats"><b>131</b> applications &middot; <b>7</b> invited to interview</div>
+    <div class="pos-stats"><b>131</b> applications &middot; <b>7</b> invited to interview &middot; <b>1</b> hired</div>
   </li>
   <li class="pos-item">
     <div class="pos-title">PhD Student<span class="pos-closed">closed</span></div>

@@ -118,17 +118,17 @@ details > summary::marker {display: none;}
 <link href="{{ site.base_url }}/emoji.css" rel="stylesheet" type='text/css'>
 <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-straight/css/uicons-regular-straight.css'>
 
-<!-- Open position banner: hidden while no position is open. Uncomment to reuse.
+<!-- Open position banner. Comment it out while no position is open or coming.
+     For an open position the badge reads "OPEN POSITION" and the title "We are Recruiting!". -->
 <div>
   <a class="open-banner" href="{{ site.base_url }}/open-position/">
     <i class="fa-solid fa-bell open-bell"></i>
     <div>
-      <div class="open-title"><span class="open-badge">OPEN POSITION</span>We are Recruiting!</div>
-      <div class="open-sub">PhD Student in Hardware-Aware AI for Analog and RF Circuits</div>
+      <div class="open-title"><span class="open-badge">COMING SOON</span>Research Assistant</div>
+      <div class="open-sub">Semi-Summer program</div>
     </div>
   </a>
 </div>
--->
 
 ## Visitors
 
